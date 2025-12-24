@@ -1,0 +1,35 @@
+.r-wrapper {
+  padding: 2rem;
+}
+
+.r-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.flexcolstart {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: gray;
+}
+
+
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.book-item {
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.book-item img {
+  width: 150%;
+  max-width: 180px;
+  height: auto;
+}
+

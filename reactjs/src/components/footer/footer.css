@@ -1,0 +1,86 @@
+
+.f-wrapper {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.f-wrapper .innerwidth {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+
+.f-left {
+  flex: 1;
+  min-width: 250px;
+}
+
+.f-left img {
+  display: block;
+  margin-bottom: 30px;
+}
+
+.f-left .text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+
+.f-right {
+  flex: 1;
+  min-width: 250px;
+}
+
+.f-right .details {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.f-right .contend {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Footer menu */
+.f-right .f-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.f-right .f-menu span {
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.f-right .f-menu span:hover {
+  color: #ff7a00;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .f-wrapper .innerwidth {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .f-left, .f-right {
+    min-width: 100%;
+  }
+
+  .f-right .f-menu {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,32 @@
+.inner-container{
+
+      gap: 1.5rem;
+      background: blue;
+      padding: 2rem;
+      border-radius: 10px;
+      border: 6px solid blue;
+      text-align: center;
+
+}
+.inner-container .firsttext{
+
+    color: white;
+    font-weight: 600;
+} 
+.inner-container .secondtext{
+
+     color: white;
+
+}
+.inner-container .thirdtext{
+
+     color: white;
+}
+.inner-container .button{
+
+    background-color: blue;
+    border: 2px solid white;
+    box-shadow: none;
+    border-radius: 10px;
+    width: 150px;
+}

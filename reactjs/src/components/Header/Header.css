@@ -1,0 +1,76 @@
+
+
+/* Wrapper */
+.h-wrapper {
+  height: 80px;
+  width: 100%;
+  background-color: #1f2937;
+  display: flex;
+  align-items: center;
+}
+
+/* Container */
+.h-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.h-container img {
+  cursor: pointer;
+  margin-right: 450px;
+}
+
+/* Menu */
+.h-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Links */
+.h-menu a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.h-menu a:hover {
+  color: #fbbf24; /* yellow hover */
+}
+
+/* Button */
+.h-menu button {
+  background-color: #fbbf24;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.h-menu button a {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.h-menu button:hover {
+  background-color: #f59e0b;
+}
+
+/* Responsive (mobile) */
+@media (max-width: 768px) {
+  .h-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .h-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

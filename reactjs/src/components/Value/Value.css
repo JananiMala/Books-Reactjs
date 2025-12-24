@@ -1,0 +1,94 @@
+
+.v-wrapper {
+  width: 100%;
+  padding: 4rem 2rem;
+  background-color: #f5f5f5; /* light background */
+  box-sizing: border-box;
+}
+
+.innerwidth {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.padding {
+  padding: 2rem 0;
+}
+.flexcontend {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+
+.v-left {
+  flex: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.v-left .image-container {
+  max-width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.v-left img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Right side - text */
+.v-right {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.v-right span:nth-child(1) {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.v-right span:nth-child(2) {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.v-right span:nth-child(3) {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Center alignment for vertical */
+.v-center {
+  align-items: center;
+}
+
+/* Flex column start for right side */
+.flexColStart {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .flexcontend {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .v-right {
+    align-items: center;
+  }
+}
